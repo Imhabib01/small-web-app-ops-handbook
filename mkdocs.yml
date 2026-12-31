@@ -1,0 +1,15 @@
+site_name: Small Web App Operations Handbook
+site_description: Health checks, logs and rollbacks for small web apps.
+
+theme:
+  name: readthedocs
+
+nav:
+  - Home: index.md
+  - Health checks: health-checks.md
+  - Logs after a deploy: logs-after-a-deploy.md
+  - Rollbacks: rollbacks.md
+  - Incident checklist: incident-checklist.md
+
+exclude_docs: |
+  requirements.txt
